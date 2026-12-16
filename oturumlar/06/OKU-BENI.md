@@ -54,7 +54,6 @@ Amaç: aynı sorguyu tek makinede çalışan DuckDB'de ve işi parçalara bölen
 Yeni bir terminal açın ve yazın:
 
 ```
-bash oturumlar/06/spark.sh
 ```
 
 - Betik Spark'ın SQL terminalini, yani `spark-sql` programını açar. Spark'ın ayarları lab'ın ayar dosyasından gelir: iki çekirdek, sürücüye 1 GB bellek ve `lake` kataloğu.
